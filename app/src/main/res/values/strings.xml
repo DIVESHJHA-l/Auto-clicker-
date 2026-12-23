@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Auto Clicker Pro</string>
+    <string name="app_tagline">Precision Touch Automation</string>
+    <string name="accessibility_service_summary">Performs user-started taps, swipes, and saved gestures</string>
+    <string name="accessibility_service_description">Auto Clicker Pro uses Android Accessibility Service solely to execute taps, multi-point sequences, swipes, and recorded gestures that you explicitly configure and start. It does not read screen content, capture passwords, or collect personal data.</string>
+
+    <!-- Notification strings -->
+    <string name="notif_channel_name">Automation Control</string>
+    <string name="notif_channel_desc">Active floating control panel and quick pause/stop controls while automating.</string>
+    <string name="notif_title_ready">Floating Panel Active</string>
+    <string name="notif_title_running">Automating • %1$s</string>
+    <string name="notif_title_paused">Paused • %1$s</string>
+    <string name="notif_title_countdown">Starting in %1$ds • %2$s</string>
+    <string name="notif_body_stats">%1$d actions completed • Tap to open app</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="notif_action_close">Close</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_targets">Targets</string>
+    <string name="nav_recorder">Recorder</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Status labels -->
+    <string name="status_enabled">Enabled</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="status_action_required">Action required</string>
+
+    <!-- Modes -->
+    <string name="mode_single">Single Target</string>
+    <string name="mode_multi">Multi Target</string>
+    <string name="mode_swipe">Auto Swipe</string>
+    <string name="mode_gesture">Gesture Replay</string>
+    <string name="mode_recorder">Gesture Recorder</string>
+
+    <!-- Permissions -->
+    <string name="perm_wizard_title">Permission Setup</string>
+    <string name="perm_disclosure_title">Accessibility Disclosure</string>
+    <string name="perm_disclosure_body">Auto Clicker Pro requires Android Accessibility Service only to dispatch touch gestures (taps, swipes, and your saved gestures) that you start. Window content retrieval is disabled—we never read text, screens, passwords, or personal data, and everything stays strictly on your device.</string>
+    <string name="perm_accessibility_title">Accessibility Service</string>
+    <string name="perm_accessibility_desc">Required to perform real taps and swipes across other apps.</string>
+    <string name="perm_overlay_title">Display Over Other Apps</string>
+    <string name="perm_overlay_desc">Required to show the movable floating control panel and draggable target markers.</string>
+    <string name="perm_notifications_title">Notifications</string>
+    <string name="perm_notifications_desc">Optional but recommended for quick Pause and Stop controls in the status bar.</string>
+    <string name="perm_open_settings">Open Settings</string>
+    <string name="perm_grant">Allow</string>
+
+    <!-- Recorder limitation notice -->
+    <string name="recorder_notice_title">How Android Gesture Recording Works</string>
+    <string name="recorder_notice_body">For privacy, Android blocks apps from silently intercepting raw touches inside other apps. When you tap Record Over Apps, a translucent capture layer opens above your current screen so you can trace taps and swipes directly over the visible controls beneath it, then replay them accurately with Accessibility gestures.</string>
+
+    <!-- Floating overlay labels -->
+    <string name="overlay_start">Start</string>
+    <string name="overlay_pause">Pause</string>
+    <string name="overlay_resume">Resume</string>
+    <string name="overlay_stop">Stop</string>
+    <string name="overlay_add">Add</string>
+    <string name="overlay_hide">Hide</string>
+    <string name="overlay_show">Show</string>
+    <string name="overlay_close">Close</string>
+    <string name="overlay_rec_hint">Tap or swipe anywhere on the translucent pad</string>
+    <string name="overlay_rec_undo">Undo</string>
+    <string name="overlay_rec_cancel">Cancel</string>
+    <string name="overlay_rec_save">Save</string>
+    <string name="overlay_rec_default_name">Gesture %1$s</string>
+
+    <!-- About & Privacy -->
+    <string name="about_body">Auto Clicker Pro is a native Android touch-automation utility built with Material Design 3 and Android Accessibility gesture APIs. Configure single-point loops, multi-target sequences, directional auto-swipes, and custom recorded gestures with precise millisecond timing, randomization, and a movable floating control panel.</string>
+    <string name="privacy_body">Your privacy comes first:\n\n• 100% Local Storage: All settings, click profiles, swipe presets, recorded gestures, and session history remain exclusively on your device.\n• Zero Screen Reading: canRetrieveWindowContent is turned off. The Accessibility Service never inspects UI text, passwords, messages, or images.\n• No Network Tracking: This app contains no analytics SDKs, no remote servers, and no account sign-in.\n• Full Control: You can pause or stop any running automation immediately from the floating panel, notification bar, or inside the app.</string>
+</resources>
